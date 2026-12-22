@@ -301,10 +301,10 @@ jobs:
                   "  return NumberOfBytes;\n\n"
                   "  // Write Debug Message to Frame Buffer"
               )
-              if "0x474C4853U" not in ftxt:
+              if False:  # DEBUG: keep on-screen FrameBuffer log
                   assert "  // Write Debug Message to Frame Buffer" in ftxt, "FrameBufferSerialPortLib hook missing!"
                   fb_ser.write_text(ftxt.replace("  // Write Debug Message to Frame Buffer", mirror, 1))
-              elif "SHENG_SILENT_FB" not in ftxt:
+              elif False:  # DEBUG: keep on-screen FrameBuffer log
                   assert "  // Write Debug Message to Frame Buffer" in ftxt, "FrameBufferSerialPortLib hook missing!"
                   fb_ser.write_text(ftxt.replace(
                       "  // Write Debug Message to Frame Buffer",
